@@ -1,0 +1,6 @@
+{
+  "name": "АРЕАЛ-ТРАНС",
+  "description": "ТОО «АРЕАЛ-ТРАНС» — Системный ИТ-интегратор: ЦОД, серверы, сетевые решения и СКС в Казахстане.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
